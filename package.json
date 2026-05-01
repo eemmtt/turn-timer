@@ -1,0 +1,26 @@
+{
+  "name": "turn-timer",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "^19.2.14"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "next": "^16.2.4",
+    "oxlint": "^1.62.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  }
+}
